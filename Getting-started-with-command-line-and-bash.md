@@ -114,7 +114,7 @@ You may want to use copy and paste for this part, but just as drawing teaches yo
 Note that the `{TERM1,TERM2}` is called a list, and `1..6` is called a range 
 
 ### Optional extra material
-[This discussion](https://askubuntu.com/questions/731721/is-there-a-way-to-create-multiple-directories-at-once-with-mkdir) may help you understand what we did with the commands in [section 5](https://github.com/YKul/Tutorials/wiki/Getting-started-with-command-line-and-bash#5-making-something-cool) a bit better.
+[This discussion](https://askubuntu.com/questions/731721/is-there-a-way-to-create-multiple-directories-at-once-with-mkdir) may help you understand what we did with the commands in [section 5](https://github.com/YKul/Tutorials/wiki/Getting-started-with-command-line-and-bash#5-make-something-cool) a bit better.
 
 For a more thorough introduction to bash, I recommend the lesson material by [The Carpentries](https://swcarpentry.github.io/shell-novice/). 
 
