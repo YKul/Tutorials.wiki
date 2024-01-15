@@ -52,7 +52,7 @@ While it is not required, [here](https://www.youtube.com/watch?v=id3DGvljhT4) is
 1. `..` Symbolizes the directory one step before the current working directory
 1. `~` Symbolizes our HOME directory
 
-**Useful Tips**
+**Useful Tips**<br>
 Getting used to these will help you get faster with the command line.
 1. Your terminal remembers a history of your commands which you can cycle through with the up and down arrow keys on your keyboard
 1. Usually located above the arrow keys, your Home and End keys move your caret to the beginning or end of a line
