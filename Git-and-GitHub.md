@@ -19,3 +19,4 @@ As with most computational tools, they will become second-nature with practice. 
 
 # Lessons
 1. [Getting started with GitHub](https://github.com/YKul/DISP/wiki/Getting-started-with-GitHub)
+1. [Getting started with git](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git)
