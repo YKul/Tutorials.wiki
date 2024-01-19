@@ -129,7 +129,7 @@ Searching for answers on Google is a great way of getting exposure to new materi
 I will also provide the explanation of how the answer works separately, so you can make sure you found the correct answer first, and still try figure out how it works by yourself.
 
 <details> 
-  <summary>(Click to show answer) Write the full filepath to manual.pdf (filepaths are case-sensitive) </summary>
+  <summary>(Click to show answer) Find a single-line command that will create the file .gitkeep in all subdirectories </summary>
    With Winter_2024 as your working directory, type the command `find . -type d -exec touch {}/.gitkeep \;`
 </details>
 
