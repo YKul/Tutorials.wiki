@@ -7,3 +7,5 @@ I will try to get the second tutorial ready for Monday, for now, here is the fir
 [Tutorial 1 - Git and GitHub - Lesson 1](https://github.com/YKul/Tutorials/wiki/Git-and-GitHub)
 
 [Tutorial 2 - Command Line and Bash - Lesson 1](https://github.com/YKul/Tutorials/wiki/Command-Line-and-Bash)
+
+[Tutorial 3 - Git and GitHub - Lesson 2](https://github.com/YKul/Tutorials/wiki/Git-and-GitHub)
