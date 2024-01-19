@@ -59,10 +59,10 @@ If you are ever working with a repository that has a 'master' branch, there is n
 
 Create the file: `touch acquired_skills.txt`
 
-1. Now if we use `git status` we see that our new file in listed under "Untracked files"
+2. Now if we use `git status` we see that our new file in listed under "Untracked files"
 ![image](https://github.com/YKul/DISP/assets/13456838/a83f533e-afb4-416b-a0dd-f7f0942cdf8f)
 
-1. Use `git add acquired_skill.txt` to add the new file to the staging area, waiting to be committed. Use `git status` and notice the file is now waiting to be committed.
+2. Use `git add acquired_skill.txt` to add the new file to the staging area, waiting to be committed. Use `git status` and notice the file is now waiting to be committed.
 ![image](https://github.com/YKul/DISP/assets/13456838/32a1080a-1ce0-465a-9739-3045d4678f99)
 
 ## 6. Commit the staging area
