@@ -1,7 +1,15 @@
 # Learning Objectives
-* Learn how git works
-* Install git
-* Set up your username and commit e-mail address
+* [Learn how git works](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#1-learn-how-git-works)
+* [Install git](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#2-install-git)
+* [Configure git](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#3-configure-git)
+* [Create a local repository](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#4-create-a-local-repository)
+* [Add a file to the staging area](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#5-add-a-file-to-the-staging-area)
+* [Commit the staging area](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#6-commit-the-staging-area)
+* [Change some files and track differences](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#7-make-some-changes)
+* [Pushing to a remote repository](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#8-push-to-a-remote-repository)
+* [Add .gitkeep to push nested directory structures](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#9-add-gitkeep-to-push-directory-structure)
+* [Commit and push version with embedded directories](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#10-commit-and-push-the-changes)
+* [Get motivated](https://github.com/YKul/Tutorials/wiki/Getting-started-with-Git#11-optional-extra-material)
 
 # Tasks
 
