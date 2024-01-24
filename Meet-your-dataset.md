@@ -16,7 +16,7 @@ While computers are better at processing numbers than visual data, the organizat
 In this tutorial we will explore representative example files for this project in order to better understand how the data is organized.
 
 # Learning Objectives
-* Describe the data files
+
 
 # Tasks
 ## 1. Access the data set
